@@ -163,7 +163,7 @@ func TestApplyConfigFlagsAccountChange(t *testing.T) {
 
 func TestChooseIdentityNeverUsesOwnDevice(t *testing.T) {
 	watch := device.Identity{Name: "fenix 8", Product: 4532, SerialNumber: 3500000001, SoftwareVersion: 2339}
-	virtual := device.Identity{Name: "Edge 830", Product: 3122, SerialNumber: 3398000000, SoftwareVersion: 975}
+	virtual := device.Identity{Name: "fenix 6S Pro", Product: 3288, SerialNumber: 3398000000, SoftwareVersion: 2511}
 	own := map[uint32]string{watch.SerialNumber: "fēnix 8"}
 
 	// Override that is not one of the user's devices is used as-is.

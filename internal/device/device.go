@@ -6,7 +6,7 @@
 // only pushes activities from *other* devices to the watch, so an activity that
 // carries the watch's own unit ID is assumed to be on the watch already and
 // never reaches it. By default every installation therefore gets its own
-// virtual Edge 830 with a random unit ID, generated once and kept in
+// virtual fenix 6S with a random unit ID, generated once and kept in
 // virtual_device.json.
 package device
 
@@ -31,9 +31,9 @@ type Identity struct {
 
 // Profile of the virtual device written into patched files by default.
 const (
-	DefaultName            = "Edge 830"
-	DefaultProduct         = 3122 // typedef.GarminProductEdge830
-	DefaultSoftwareVersion = 975  // firmware 9.75
+	DefaultName            = "fenix 6S Pro"
+	DefaultProduct         = 3288 // typedef.GarminProductFenix6s
+	DefaultSoftwareVersion = 2511 // firmware 25.11
 )
 
 // Fallback is used only when no valid identity is available at all (e.g. the
@@ -51,7 +51,7 @@ const (
 	serialMax = 3_499_999_999
 )
 
-// NewVirtual returns a virtual Edge 830 with a random unit ID that is not in
+// NewVirtual returns a virtual fenix 6S with a random unit ID that is not in
 // taken (the unit IDs of the user's real devices; may be nil).
 func NewVirtual(taken map[uint32]string) Identity {
 	for {

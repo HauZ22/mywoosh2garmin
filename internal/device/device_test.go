@@ -6,7 +6,7 @@ import (
 	"testing"
 )
 
-func TestNewVirtualIsEdge830WithFreeSerial(t *testing.T) {
+func TestNewVirtualIsFenix6SWithFreeSerial(t *testing.T) {
 	taken := map[uint32]string{}
 	for i := 0; i < 200; i++ {
 		id := NewVirtual(taken)
