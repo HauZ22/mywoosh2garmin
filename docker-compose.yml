@@ -9,7 +9,7 @@
 #   edge    = aktueller Stand des main-Branches (Vorabversion)
 services:
   mywhoosh2garmin:
-    image: ghcr.io/hauz22/mywhoosh2garmin:${IMAGE_TAG:-latest}
+    image: ghcr.io/hauz22/mywoosh2garmin:${IMAGE_TAG:-latest}
     container_name: mywhoosh2garmin
     environment:
       GARMIN_EMAIL: ${GARMIN_EMAIL:-}

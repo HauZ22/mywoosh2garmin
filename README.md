@@ -184,7 +184,7 @@ git tag v1.2.0 && git push origin v1.2.0
 Das löst zwei Workflows aus:
 
 - `release.yml` baut die Windows-App und hängt sie an das GitHub-Release.
-- `docker.yml` veröffentlicht das Image als `ghcr.io/hauz22/mywhoosh2garmin:1.2.0`, `:1.2`, `:1` und `:latest`.
+- `docker.yml` veröffentlicht das Image als `ghcr.io/hauz22/mywoosh2garmin:1.2.0`, `:1.2`, `:1` und `:latest`.
 
 Jeder Push auf `main` aktualisiert zusätzlich das Vorabimage `:edge`.
 
